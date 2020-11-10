@@ -28,6 +28,12 @@ serve
 
 In your browser visit http://localhost:3000. Your bot is now up and plays using Lc0.
 
+## Configure your bot
+
+Add the necessary config variables by editing `serve.bat`.
+
+Each config var goes to a separate line, in the format `set CONFIG_VAR_NAME=value` .
+
 ## Download a net ( weights ) for Lc0
 
 Download a net from https://github.com/LeelaChessZero/lc0/wiki/Best-Nets-for-Lc0 .
