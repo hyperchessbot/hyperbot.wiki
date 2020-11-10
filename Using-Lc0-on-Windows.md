@@ -1,4 +1,4 @@
-# To use the Lc0 engine on a Windows machine do the following.
+# To use the Lc0 engine on a Windows machine do the following
 
 ## Download git
 
