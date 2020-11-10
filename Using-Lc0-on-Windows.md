@@ -4,7 +4,7 @@
 
 https://git-scm.com/download/
 
-## Download and install Node.js
+## Download and install Node.js and npm
 
 https://nodejs.org/en/download/
 
