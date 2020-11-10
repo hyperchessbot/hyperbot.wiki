@@ -20,8 +20,9 @@ In the console window type:
 git clone https://github.com/hyperchessbot/hyperbot
 cd hyperbot
 npm install
-notepad serve.bat
 ```
+
+Based on the path shown in the console window's path find the downloaded repo in your file explorer and open `serve.bat` in a text editor or type `notepad serve.bat` in the console window, which will open it in notepad text editor.
 
 Fill in you bot token and bot name in serve.bat and save the file.
 
