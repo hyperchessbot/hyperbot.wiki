@@ -1,8 +1,12 @@
 # To use the Lc0 engine on a Windows machine do the following
 
-## Download git
+## Download and install git
 
-https://git-scm.com/download/win
+https://git-scm.com/download/
+
+## Download and install Node.js
+
+https://nodejs.org/en/download/
 
 ## Open a console ( terminal, command prompt ) window
 
@@ -15,6 +19,7 @@ In the console window type:
 ```
 git clone https://github.com/hyperchessbot/hyperbot
 cd hyperbot
+npm install
 notepad serve.bat
 ```
 
