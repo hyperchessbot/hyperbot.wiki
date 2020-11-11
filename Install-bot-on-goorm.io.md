@@ -73,6 +73,12 @@ Edit the file with your bot's credentials, then save it with File / Save or Ctrl
 ./serve.sh
 ```
 
+or
+
+```
+bash serve.sh
+```
+
 ## Configuring bot
 
 To configure your bot, edit serve.sh and for every config var enter a new line at the top of the document in the form
