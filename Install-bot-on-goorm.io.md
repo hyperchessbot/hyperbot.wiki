@@ -37,7 +37,7 @@ npm install -g n
 n latest
 ```
 
-**Close the container and run it again** so that your new Node.js version becomes default ( to close the container, from the top right context menu showing your login choose Close Container ).
+**Close the container and run it again** so that your new Node.js version becomes default ( to close the container, from the top right context menu showing your login, choose Close Container ).
 
 After running the terminal always switch to the hyperbot folder:
 
