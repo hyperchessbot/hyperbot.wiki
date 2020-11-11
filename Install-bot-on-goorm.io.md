@@ -1,5 +1,9 @@
 # Install bot on goorm.io
 
+## Sign up to goorm.io
+
+Visit https://www.goorm.io/ and press Sign up.
+
 ## Create Node.js container
 
 Visit https://ide.goorm.io/my, and click on Create new container.
