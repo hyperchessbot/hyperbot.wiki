@@ -1,1 +1,70 @@
 # Install bot on goorm.io
+
+## Create Node.js container
+
+Visit https://ide.goorm.io/my, and click on Create new container.
+
+Fill in "Nodejs" for both Name and Description.
+
+From the stack options select Nodejs.
+
+Then press Create (Ctrl + M) button.
+
+When your container is ready, press Run container.
+
+From now on you will work in the terminal of this container.
+
+To paste text into the terminal, right click over the terminal and select Paste from the context menu.
+
+## Clone repository
+
+```
+git clone https://github.com/hyperchessbot/hyperbot
+cd hyperbot
+```
+
+## Update Node.js version
+
+```
+npm cache clean -f
+npm install -g n
+n latest
+```
+
+**Close the container and run it again** so that your new Node.js version becomes default.
+
+After running the terminal always switch to the hyperbot folder:
+
+```
+cd hyperbot
+```
+
+## Install dependencies
+
+```
+npm install
+```
+
+## Install Lc0 dependencies
+
+```
+bash lc0deps.sh
+```
+
+Wait patiently, this may take some time to complete.
+
+## Edit serve.sh
+
+```
+goorm serve.sh
+```
+
+This will open serve.sh in a text editor.
+
+Edit the file with your bot's credentials, then save it with File / Save or Ctrl + S.
+
+## Start bot
+
+```
+./serve.sh
+```
