@@ -67,6 +67,8 @@ goorm serve.sh
 
 This will open serve.sh in a text editor.
 
+![](blob:https://imgur.com/c7f0123a-495a-4b48-a2e7-b4b1a65289ef)
+
 Edit the file with your bot's credentials, then save it with File / Save or Ctrl + S.
 
 ## Start bot
@@ -89,7 +91,7 @@ To configure your bot, edit serve.sh and for every config var enter a new line a
 export CONFIG_VAR_NAME=value
 ```
 
-By default the only configuration apart from credentials is `USE_LC0=true` which makes your bot use the Lc0 engine.
+By default the only configuration apart from credentials is `USE_LC0=true` which makes your bot use the Lc0 engine and `ENGINE_MOVE_OVERHEAD=1000` so that your engine does not time out ( increase this if necessary ).
 
 ## Open bot home page
 
