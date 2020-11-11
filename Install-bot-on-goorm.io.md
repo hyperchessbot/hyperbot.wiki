@@ -18,6 +18,8 @@ When your container is ready, press Run container.
 
 From now on you will work in the terminal of this container.
 
+![](https://i.imgur.com/hW8JcyR.png)
+
 To paste text into the terminal, right click over the terminal and select Paste from the context menu.
 
 ## Clone repository
@@ -35,7 +37,7 @@ npm install -g n
 n latest
 ```
 
-**Close the container and run it again** so that your new Node.js version becomes default.
+**Close the container and run it again** so that your new Node.js version becomes default ( to close the container, from the top right context menu showing your login choose Close Container ).
 
 After running the terminal always switch to the hyperbot folder:
 
