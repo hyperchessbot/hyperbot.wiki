@@ -12,7 +12,7 @@ Fill in "Nodejs" for both Name and Description.
 
 From the stack options select Nodejs.
 
-Then press Create (Ctrl + M) button.
+Press the Create (Ctrl + M) button.
 
 When your container is ready, press Run container.
 
