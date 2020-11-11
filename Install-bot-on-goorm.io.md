@@ -99,4 +99,6 @@ There should be a default Registered URL and Port pointing to Port 3000.
 
 Click on the open window icon of this url ( button right to the url ).
 
+![](https://i.imgur.com/6emvf27.png)
+
 If your bot is not running this window may show Connection Refused. In this case run your bot and refresh the window.
