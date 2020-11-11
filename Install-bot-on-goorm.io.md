@@ -67,7 +67,7 @@ goorm serve.sh
 
 This will open serve.sh in a text editor.
 
-![](blob:https://imgur.com/c7f0123a-495a-4b48-a2e7-b4b1a65289ef)
+![](https://i.imgur.com/en06fJn.png)
 
 Edit the file with your bot's credentials, then save it with File / Save or Ctrl + S.
 
