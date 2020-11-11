@@ -71,6 +71,8 @@ This will open serve.sh in a text editor.
 
 Edit the file with your bot's credentials, then save it with File / Save or Ctrl + S.
 
+![](https://i.imgur.com/QWEtshk.png)
+
 ## Start bot
 
 ```
