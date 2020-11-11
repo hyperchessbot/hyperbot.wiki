@@ -1,1 +1,1 @@
-Under construction.
+# Install bot on goorm.io
