@@ -17,3 +17,5 @@ In the terminal type:
 cd hyperbot
 ./latest
 ```
+
+If during update a vim text editor opens up asking you to make a commit message, type `:qa!` to close this editor.
