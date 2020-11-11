@@ -5,6 +5,8 @@
 In the terminal type:
 
 ```
+cd hyperbot
+
 move serve.sh serve.sh.old
 move serve.bat serve.bat.old
 move lc0goorm/weights.pb.gz lc0goorm/weights.pb.gz.old
@@ -30,6 +32,8 @@ latest
 In the terminal type:
 
 ```
+cd hyperbot
+
 mv serve.sh serve.sh.old
 mv serve.bat serve.bat.old
 mv lc0goorm/weights.pb.gz lc0goorm/weights.pb.gz.old
