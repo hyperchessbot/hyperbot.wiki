@@ -88,3 +88,13 @@ export CONFIG_VAR_NAME=value
 ```
 
 By default the only configuration apart from credentials is `USE_LC0=true` which makes your bot use the Lc0 engine.
+
+## Open bot home page
+
+Go to PROJECT / Running URL and Port.
+
+There should be a default Registered URL and Port pointing to Port 3000.
+
+Click on the open window icon of this url ( button right to the url ).
+
+Click on the open window symbol
