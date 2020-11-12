@@ -23,7 +23,8 @@ git checkout master
 In the Gitpod terminal type:
 
 ```
-git pull upstream master
+git fetch upstream master
+git reset --hard upstream/master
 ```
 
 ## Push changes to your repo
