@@ -59,6 +59,8 @@ Press Compare and pull request
 
 ![](https://i.imgur.com/bGL8mxx.png)
 
-Leave a comment if necessary, then press Creat pull request.
+Leave a comment if necessary, then press Create pull request
 
 ![](https://i.imgur.com/vy2rmoR.png)
+
+You have created a pull request and from now on it depends on the maintainer of the main project to accept or reject it.
