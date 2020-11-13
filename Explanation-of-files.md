@@ -109,7 +109,7 @@ file of size 959 bytes
 # polyglot
 directory
 
-### module for reqding polyglot book
+### module for reading polyglot book
 
 
 # serve.bat
