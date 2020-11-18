@@ -1,4 +1,6 @@
-# Creating your app on Heroku
+# Creating and configuring your app on Heroku
+
+## Create app
 
 Log in to your Heroku account and visit https://dashboard.heroku.com/apps .
 
@@ -14,7 +16,7 @@ When everything is set, press "Create app".
 
 ![](https://i.imgur.com/FJEN0k7.png)
 
-## Configuring deploy
+## Configure deploy
 
 Upon creating your app, you will be taken to the Deploy tab. Click on Deploy if you are not already in this tab.
 
@@ -43,3 +45,9 @@ Wait for the build to finish. After successful build click on "View" to view you
 You can open your app using "Open app" button in the top right of your dashboard.
 
 ![](https://i.imgur.com/rdtjdRH.png)
+
+## Configure app
+
+In the "Settings" tab click on "Reveal config vars".
+
+![](https://i.imgur.com/SMCKLDD.png)
