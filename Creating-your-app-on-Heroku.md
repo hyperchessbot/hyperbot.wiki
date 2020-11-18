@@ -10,4 +10,15 @@ Enter a name for your app ( this name has to be unique, if the name you type in 
 
 In "Choose region" select Europe ( this is necessary so that your server is close to lichess server in Paris ).
 
+When everything is set, press "Create app".
+
 ![](https://i.imgur.com/FJEN0k7.png)
+
+## Configuring deploy
+
+Upon creating your app, you will be taken to the Deploy tab. Click on Deploy if you are not already in this tab.
+
+Click "GitHub" to link your GitHub account.
+
+![](https://i.imgur.com/rwnYvDt.png)
+
