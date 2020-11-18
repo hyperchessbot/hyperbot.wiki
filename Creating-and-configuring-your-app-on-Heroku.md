@@ -62,7 +62,7 @@ For "KEY" enter "BOT_NAME", for value enter your bot's lichess user name. Then p
 
 ![](https://i.imgur.com/fJA2oB0.png)
 
-After everything was done your config looks like this ( used "xxx" for a mock token, but in reality this should be your actual lichess access token ):
+After everything was done your config should look like this ( used "xxx" for a mock token, but in reality this should be your actual lichess access token ):
 
 ![](https://i.imgur.com/X8pjxQU.png)
 
