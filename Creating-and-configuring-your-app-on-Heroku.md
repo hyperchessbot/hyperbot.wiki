@@ -51,3 +51,15 @@ You can open your app using "Open app" button in the top right of your dashboard
 In the "Settings" tab click on "Reveal config vars".
 
 ![](https://i.imgur.com/SMCKLDD.png)
+
+For "KEY" enter "TOKEN", for value enter your lichess access token. Then press "Add".
+
+![](https://i.imgur.com/frgJILp.png)
+
+Create an other config var.
+
+For "KEY" enter "BOT_NAME", for value enter your bot's lichess user name. Then press "Add".
+
+![](https://i.imgur.com/fJA2oB0.png)
+
+Your bot should be up and running now.
