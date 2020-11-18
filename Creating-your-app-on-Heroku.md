@@ -25,3 +25,14 @@ Click "GitHub" to link your GitHub account.
 Press "Search" to list all your repositories. Find your forked repo among the listed and press and to select it for deployment press "Connect".
 
 ![](https://i.imgur.com/7YprEuJ.png)
+
+You should select the branch that has to be deployed ( "master" ). Currently the app only has one branch, so "master" is selected by default.
+
+Press "Enable Automatic Deploys" so that your app is updated when you push changes to your repo.
+
+In order to deploy your app for the first time press "Deploy branch".
+
+![](https://i.imgur.com/iND4vNt.png)
+
+## Open app
+
