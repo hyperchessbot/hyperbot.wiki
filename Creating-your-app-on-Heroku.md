@@ -34,5 +34,12 @@ In order to deploy your app for the first time press "Deploy branch".
 
 ![](https://i.imgur.com/iND4vNt.png)
 
+Wait for the build to finish. After successful build click on "View" to view your app.
+
+![](https://i.imgur.com/GEqnQ3T.png)
+
 ## Open app
 
+You can open your app using "Open app" button in the top right of your dashboard.
+
+![](https://i.imgur.com/rdtjdRH.png)
