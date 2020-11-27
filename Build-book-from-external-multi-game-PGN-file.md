@@ -21,3 +21,11 @@ In the repo view click on Add file / Upload files
 Drag the file into the Drag files here to add them to your repository box
 
 ![](https://i.imgur.com/duuHKEB.png)
+
+Wait for the progress bar to complete file upload
+
+![](https://i.imgur.com/CIpLsPb.png)
+
+When the upload finishes and your file name appears among uploaded files, press Commit changes
+
+![](https://i.imgur.com/BK0Cf6q.png)
