@@ -11,3 +11,9 @@ Give a name to your repo and add a short description. Add a readme to the repo b
 ![](https://i.imgur.com/IIQEq1W.png)
 
 Press Create repository.
+
+## Upload a multi game PGN file
+
+In the repo view click on Add file / Upload files
+
+![](https://i.imgur.com/MGhWrRE.png)
