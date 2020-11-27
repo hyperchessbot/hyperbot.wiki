@@ -29,3 +29,19 @@ Wait for the progress bar to complete file upload
 When the upload finishes and your file name appears among uploaded files, press Commit changes
 
 ![](https://i.imgur.com/BK0Cf6q.png)
+
+## Open file in raw view
+
+In the repo view click on the newly uploaded PGN file's name
+
+![](https://i.imgur.com/19RFh8z.png)
+
+Click on View raw
+
+![](https://i.imgur.com/RIjQfLH.png)
+
+## Copy file link
+
+Copy the file link from your browser's address bar
+
+![](https://i.imgur.com/uneFX1W.png)
