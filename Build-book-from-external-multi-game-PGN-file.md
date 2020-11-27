@@ -45,3 +45,13 @@ Click on View raw
 Copy the file link from your browser's address bar
 
 ![](https://i.imgur.com/uneFX1W.png)
+
+## Set PGN_URL config var on Heroku
+
+Create a new config var PGN_URL on Heroku and set it to the link you copied from your browser's address bar ( also provide your MONGODB_URI and set MONGO_VERSION to 2 )
+
+**example url** : https://raw.githubusercontent.com/hyperchessbot/pgnrepo/main/2020-11.bare.%5B5159%5D.pgn
+
+![](https://i.imgur.com/9qU20cB.png)
+
+On application startup the MongoDb book builder will start building this multi game PGN file into your MongoDb book.
