@@ -17,3 +17,7 @@ Press Create repository.
 In the repo view click on Add file / Upload files
 
 ![](https://i.imgur.com/MGhWrRE.png)
+
+Drag the file
+
+![](https://i.imgur.com/QluNKpL.png)
